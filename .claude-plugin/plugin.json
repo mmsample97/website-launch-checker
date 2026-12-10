@@ -1,0 +1,24 @@
+{
+  "author": {
+    "name": "Mustafa Morkas"
+  },
+  "description": "Check any website before it goes live against a 15-point launch checklist, plus extra checks for its type, and get a pass or fail report with evidence and fixes.",
+  "displayName": "Website Launch Checker",
+  "documentationUrl": "https://github.com/mmsample97/website-launch-checker",
+  "homepage": "https://github.com/mmsample97/website-launch-checker",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "website-launch",
+    "launch-checklist",
+    "seo-basics",
+    "plain-english",
+    "pre-launch-audit"
+  ],
+  "license": "MIT",
+  "name": "m97-website-launch-checker",
+  "repository": "https://github.com/mmsample97/website-launch-checker",
+  "version": "1.0.0",
+  "privacyPolicyUrl": "https://github.com/mmsample97/website-launch-checker#data-handling",
+  "supportUrl": "https://github.com/mmsample97/website-launch-checker/issues",
+  "termsOfServiceUrl": "https://github.com/mmsample97/website-launch-checker/blob/main/LICENSE"
+}
