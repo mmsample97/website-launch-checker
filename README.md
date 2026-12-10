@@ -1,24 +1,8 @@
-> Free version, here on GitHub: Check only. It tells you what is wrong, you fix it yourself.
->
-> Paid version, ready fix kit: Same check, PLUS the fix ready to use. Templates, examples, and a client ready report. You do not start from zero.
->
-> Get the paid version here:
->
-> - Agensi,  [website-launch-checker on Agensi](https://www.agensi.io/skills/website-launch-checker)
-> - PromptBase,  [Websitelaunchchecker on PromptBase](https://promptbase.com/skill/websitelaunchchecker)
-
----
-
 # Website Launch Checker
 
-An AI skill that checks any website before it goes live.
+Check any website before it goes live, against a 15-point launch checklist plus extra checks for its type, and get a pass or fail report with evidence and fixes.
 
-Give your AI agent your site URL, demo link, or folder of site files, answer a few questions, and it goes through a 15-point list, plus extra checks for your website type, then gives you a pass/fail report with evidence and fixes. No guessing. If something cannot be verified, it says so.
-
-## What is new in v2
-
-V2 works for any website type, with [square bracket] variables you fill in:
-[WEBSITE TYPE], [LANGUAGE], [MAIN GOAL], [MAIN PAGES], [HAS A FORM], [SELLS ONLINE], [TAKES BOOKINGS].
+Give Claude a site URL, a demo link, or a folder of site files, and answer a few questions: what type of site it is, its language, its main goal, whether it sells online, and whether it takes bookings. Claude goes through the 15 core checks, adds the checks that fit the site type, and marks each one with the evidence it found. If something cannot be verified, the report says so instead of guessing.
 
 ## The 15 checks, for every website
 
@@ -38,55 +22,45 @@ V2 works for any website type, with [square bracket] variables you fill in:
 14. FAQ
 15. Only real testimonials
 
-## Extra checks, by website type
+Extra checks cover online stores, portfolios and agencies, blogs, restaurants, clinics and booking sites, landing pages, and SaaS or app sites. The report also gives separate design notes.
 
-- Online store: price, cart, checkout, shipping, returns, out of stock
-- Portfolio, agency, or freelancer: real work samples, clear next step
-- Blog, news, or content: date, author, category, search, working links
-- Restaurant, clinic, salon, or booking: booking steps, hours, location, price before booking
-- Landing page: one clear goal, one clear button, works on a phone
-- SaaS, app, or software: pricing, sign up, sign in, password reset, support
+## Example prompts
 
-It also gives separate design notes: no AI slop layouts, consistent number formatting, works on a phone, and plain, readable information.
-
-## Who it is for
-
-Any website owner, and the people who build websites for them.
-Small business, online store, portfolio, blog, landing page, agency, restaurant, clinic, SaaS, or other.
-Made for any language, and for visitors who may read English as a second language.
+1. "Check my website with website-launch-checker. It is a small business site in English, the main goal is getting leads, it has a contact form, and it does not sell online."
+2. "My online store goes live on Friday. Run the launch check on this demo link and list the blockers first."
+3. "Here is the folder of my restaurant site files. It is in English and Arabic and takes bookings. Is it ready to publish?"
 
 ## How to use it
 
-1. Install the skill in your AI agent (see below).
-2. Give your agent your site URL, demo link, or folder of site files.
-3. Answer, in plain words: what type of site is it, what language, what is its main goal, does it sell online, does it take bookings?
-4. Ask: "Check my website with website-launch-checker."
-5. Read the report. Fix the blockers first: fake testimonials, a form with no spam protection, or a form with no thank-you confirmation will always block a "Ready" verdict.
+1. Install the plugin.
+2. Give Claude your site URL, demo link, or folder of site files.
+3. Answer the questions in plain words: site type, language, main goal, sells online, takes bookings.
+4. Read the report. Fix the blockers first: fake testimonials, a form with no spam protection, or a form with no thank-you confirmation always block a Ready verdict.
 
-Two steps need the site owner, and the skill will list them separately: Google Search Console and Google Analytics need the owner's Google account, and testimonials need to be confirmed as real, with permission to show them.
+Two steps need the site owner, and the report lists them separately: Google Search Console and Google Analytics need the owner's Google account, and testimonials must be confirmed as real, with permission to show them.
 
-## Examples
+## Read-only limits
 
-- Example 1, online store: [WEBSITE TYPE: online store], [LANGUAGE: English], [MAIN GOAL: sell online], [SELLS ONLINE: yes], [TAKES BOOKINGS: no]. Report shows cart and checkout checks, plus the 15 core checks.
-- Example 2, portfolio: [WEBSITE TYPE: portfolio], [LANGUAGE: English], [MAIN GOAL: show work], [SELLS ONLINE: no], [TAKES BOOKINGS: no]. Report shows real work sample checks, plus the 15 core checks.
-- Example 3, restaurant: [WEBSITE TYPE: restaurant], [LANGUAGE: English and Arabic], [MAIN GOAL: take bookings], [SELLS ONLINE: no], [TAKES BOOKINGS: yes]. Report shows booking, hours, and location checks, plus the 15 core checks.
-
-## How to install it
-
-Works with any AI agent that can read a SKILL.md file, including Claude, Copilot, Cursor, Gemini, ChatGPT, DeepSeek, Hermes, OpenClaw and other AI tools.
-
-Copy the `SKILL.md` file into your skills folder, in a folder called `website-launch-checker`, then restart your agent. The skill file itself is just instructions. It collects no data and sends nothing anywhere.
-
-## What it will not do
-
-- It will not redesign your site.
-- It will not invent testimonials, statistics, or reviews.
+- It checks and reports. It does not redesign or change your site.
+- It will not submit a real form or place a real order unless you say it may.
 - It will not mark a check as passed without evidence.
-- It will not submit a real form, or place a real order, unless you say it may.
+- It will not invent testimonials, statistics, or reviews.
+
+## Data handling
+
+This plugin is instructions only. It collects no data, stores no data, and sends nothing to any outside service. It uses only what you share in your Claude conversation.
 
 ## Files
 
-- `SKILL.md` - the full skill: instructions, checklist, hard rules, and report format.
+- `skills/website-launch-checker/SKILL.md` - the full skill: instructions, checklist, hard rules, and report format.
+- `SKILL.md` - the same skill at the repository root, for AI agents that read a root skill file.
+
+## Optional paid version
+
+This free plugin gives the full check. A separate paid version adds a ready fix kit with templates, examples, and a client-ready report:
+
+- Agensi: https://www.agensi.io/skills/website-launch-checker
+- PromptBase: https://promptbase.com/skill/websitelaunchchecker
 
 ## License
 
