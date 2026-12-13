@@ -6,8 +6,7 @@
   "displayName": "Website Launch Checker",
   "documentationUrl": "https://github.com/mmsample97/website-launch-checker",
   "homepage": "https://github.com/mmsample97/website-launch-checker",
-  "icon": "./.claude-plugin/icon.png",
-  "keywords": [
+    "keywords": [
     "website-launch",
     "launch-checklist",
     "seo-basics",
@@ -17,7 +16,7 @@
   "license": "MIT",
   "name": "m97-website-launch-checker",
   "repository": "https://github.com/mmsample97/website-launch-checker",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "privacyPolicyUrl": "https://github.com/mmsample97/website-launch-checker#data-handling",
   "supportUrl": "https://github.com/mmsample97/website-launch-checker/issues",
   "termsOfServiceUrl": "https://github.com/mmsample97/website-launch-checker/blob/main/LICENSE"
